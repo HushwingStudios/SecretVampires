@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Game Rules – Secret Vampires</title>
+<style>
+  body { max-width: 48rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; font: 1.05rem/1.6 system-ui, sans-serif; color: #e8ddd2; background: #17110f; }
+  h1, h2, h3 { line-height: 1.25; color: #e2595f; }
+  h2 { margin-top: 2.6rem; font-size: 1.45rem; }
+  h3 { margin-top: 1.8rem; font-size: 1.12rem; color: #f0b46a; }
+  a { color: #f0b46a; }
+  .scroll { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { padding: .55rem .6rem; text-align: left; vertical-align: top; border-bottom: 1px solid #46352f; }
+  th { color: #f0b46a; }
+  td:first-child { font-weight: 600; }
+  nav { padding: .8rem 1.2rem; border: 1px solid #46352f; border-radius: .5rem; }
+  nav ul { margin: 0; padding-left: 1.1rem; columns: 2; }
+  .tip { padding: .7rem 1rem; border-left: 3px solid #f0b46a; background: #231a16; }
+  .common { color: #ffffff; }
+  .rare { color: #8fb4ff; }
+  .legendary { color: #d59bff; }
+  .vampire { color: #ff625a; }
+  .human { color: #b8e08c; }
+  @media (max-width: 34rem) { nav ul { columns: 1; } }
+</style>
+</head>
+<body>
+<h1>Rules of Secret Vampires</h1>
+<p>A game of secret roles for 4 to 9 players. These are the rules as the computer game plays them.</p>
+
+<nav>
+  <ul>
+    <li><a href="#story">The story</a></li>
+    <li><a href="#goal">Who wins</a></li>
+    <li><a href="#setup">Before the match</a></li>
+    <li><a href="#basics">The basics</a></li>
+    <li><a href="#day">The day</a></li>
+    <li><a href="#trial">Trials</a></li>
+    <li><a href="#death">Lives and death</a></li>
+    <li><a href="#seats">Left, right and neighbors</a></li>
+    <li><a href="#roles">Roles and their cards</a></li>
+    <li><a href="#castle">Cards of the castle</a></li>
+    <li><a href="#traps">Traps</a></li>
+    <li><a href="#talking">Talking</a></li>
+  </ul>
+</nav>
+
+<h2 id="story">The story</h2>
+<p>Count Dracula has invited you to Bran Castle, but nobody has seen him yet, and the doors are locked. He is one of you, and he may not be alone. Every night the vampires bite. Find out who they are and get rid of them, or find three keys and escape. Just be careful not to condemn an innocent.</p>
+
+<h2 id="goal">Who wins</h2>
+<p>Every player secretly belongs to the <span class="human">humans</span> or to the <span class="vampire">vampires</span>. The match ends at once when one of these things happens:</p>
+<div class="scroll"><table>
+  <tr><th>What happened</th><th>Who wins</th></tr>
+  <tr><td>Three keys lie on the table</td><td>The humans, except for Van Helsing</td></tr>
+  <tr><td>All vampires are dead</td><td>The humans, including Van Helsing</td></tr>
+  <tr><td>All humans are dead</td><td>The vampires</td></tr>
+</table></div>
+<p>The dead win and lose together with their side. Three roles or situations are special:</p>
+<ul>
+  <li><strong>Van Helsing</strong> only wins if all vampires die, and never if one of his Wooden Stakes has killed a human.</li>
+  <li><strong>The Executioner</strong> wins with the humans, but only if he does not hold any Executioner card at the end of the match. If he dies, what he held at that moment counts. Once he has fulfilled the task on one of his cards, he wins no matter what happens next, even if he dies or the vampires win. Only he learns about it.</li>
+  <li><strong>Whoever is transformed</strong> into a vampire loses the old role and wins with the vampires.</li>
+</ul>
+
+<h2 id="setup">Before the match</h2>
+<h3>Difficulty</h3>
+<div class="scroll"><table>
+  <tr><th>Difficulty</th><th>Cards</th><th>Role deck</th><th>Castle deck</th></tr>
+  <tr><td>Beginner</td><td>Only <span class="common">common</span> ones</td><td>4 cards</td><td>32 cards</td></tr>
+  <tr><td>Advanced</td><td><span class="common">Common</span> and <span class="rare">rare</span> ones</td><td>6 cards</td><td>46 cards</td></tr>
+  <tr><td>Expert</td><td>All, including the <span class="legendary">legendary</span> ones</td><td>7 cards</td><td>50 cards</td></tr>
+</table></div>
+<p>There are 4 copies of a common card, 2 of a rare one and 1 of a legendary one. The color behind the name of a card shows how rare it is: white, blue or purple.</p>
+
+<h3>Roles by the number of players</h3>
+<p>Some roles are always in the match, the rest is drawn at random. Nobody knows which of them were drawn.</p>
+<div class="scroll"><table>
+  <tr><th>Players</th><th>Always</th><th>Drawn at random</th></tr>
+  <tr><td>4</td><td>Dracula, Van Helsing</td><td>2 of Priest, Doctor, both Nightjar Catchers, Executioner</td></tr>
+  <tr><td>5</td><td>Dracula, Executioner, Van Helsing</td><td>2 of Priest, Doctor, both Nightjar Catchers</td></tr>
+  <tr><td>6</td><td>Dracula, Dracula's Bride, Van Helsing</td><td>3 of Priest, Doctor, Arsonist, both Nightjar Catchers, Executioner</td></tr>
+  <tr><td>7</td><td>Dracula, Dracula's Bride, Executioner, Van Helsing</td><td>3 of Priest, Doctor, Arsonist, Chatterbox, both Nightjar Catchers</td></tr>
+  <tr><td>8</td><td>Dracula, Dracula's Bride, Dracula's Servant, Van Helsing</td><td>4 of Priest, Doctor, Arsonist, Loony, Chatterbox, both Nightjar Catchers, Executioner</td></tr>
+  <tr><td>9</td><td>Dracula, Dracula's Bride, Dracula's Servant, Executioner, Van Helsing</td><td>4 of Priest, Doctor, Arsonist, Loony, Chatterbox, both Nightjar Catchers</td></tr>
+</table></div>
+<p>The host can also choose the roles. There has to be at least one Dracula and at least one human, and the same role can be there several times.</p>
+
+<h3>The start</h3>
+<p>Beds are assigned at random and a random player gets the token of the starting player. Everyone has 3 lives and their own shuffled deck, which only contains cards of their role. The first day has no dawn: it begins with the morning, when everyone just takes the first card of their deck.</p>
+
+<h2 id="basics">The basics</h2>
+<ul>
+  <li><strong>Your deck</strong> lies on your bed. At night, the others can secretly put cards on top of it. In the morning you draw them.</li>
+  <li><strong>Your hand</strong> is secret. There is no limit to how many cards you can hold.</li>
+  <li><strong>Role cards</strong> can only be used by the role on them. Vampires can use the cards of all vampires. If you get a card of another role, you can only throw it away at night. The cards of the Doctor and of the castle can be used by everyone.</li>
+  <li><strong>Secrets</strong> are played face down at dusk and revealed at dawn.</li>
+  <li><strong>Items</strong> lie face up in front of you. Permanent ones stay until you die, the others until your next morning.</li>
+  <li><strong>The castle deck</strong> is shared. When it runs out, the discarded castle cards are shuffled and return to it. Role cards stay on the discard pile.</li>
+</ul>
+<div class="tip">Hold your own bed to see which cards your deck started with. Hold the bed of somebody else to note which role you think they have, only you can see it.</div>
+
+<h2 id="day">The day</h2>
+<p>A day has five phases. In all of them except for dawn, the players take turns clockwise from the starting player. The host can turn the timer off, then a turn lasts until the player ends it.</p>
+<div class="scroll"><table>
+  <tr><th>Phase</th><th>What you do</th><th>Time</th></tr>
+  <tr><td>1. Dawn</td><td>The token moves, secrets are revealed</td><td>10 s for everyone</td></tr>
+  <tr><td>2. Morning</td><td>Draw from your own deck</td><td>10 s per player</td></tr>
+  <tr><td>3. Exploration</td><td>Search the castle for cards</td><td>20 s per player</td></tr>
+  <tr><td>4. Dusk</td><td>Play cards, accuse others</td><td>30 s per player</td></tr>
+  <tr><td>5. Night</td><td>Secretly put one card on a deck</td><td>30 s per player</td></tr>
+</table></div>
+
+<h3>1. Dawn</h3>
+<p>The token of the starting player moves clockwise to the next living player. Then all secrets are revealed one after another, beginning with those of the starting player.</p>
+
+<h3>2. Morning</h3>
+<p>Draw the top card of your deck. The card says what you can do with it:</p>
+<ul>
+  <li><strong>Play:</strong> it takes effect right away, then you draw the next card.</li>
+  <li><strong>Discard:</strong> you throw it away and draw the next card.</li>
+  <li><strong>Take:</strong> it goes to your hand and your morning ends.</li>
+</ul>
+<p>Often there is only one possibility, then it happens by itself. If you do not choose in time, a card that heals is played if you are wounded, any other card is taken, or discarded if you can't take it. The morning also ends when your deck is empty.</p>
+<p>The effect of a card counts only when it is drawn from a deck. A bite that gets to your hand in another way, for example by Theft, does not hurt you.</p>
+
+<h3>3. Exploration</h3>
+<p>You can take up to 4 cards from the castle, one after another. The more you take, the more likely you step on a <a href="#traps">trap</a>:</p>
+<div class="scroll"><table>
+  <tr><th>Card of the day</th><td>1st</td><td>2nd</td><td>3rd</td><td>4th</td></tr>
+  <tr><th>Risk of a trap</th><td>0 %</td><td>25 %</td><td>50 %</td><td>75 %</td></tr>
+</table></div>
+<p>A trap takes 1 life and ends your exploration for the day.</p>
+<div class="tip">With your last life, any trap is deadly. The first card of the day is always safe.</div>
+
+<h3>4. Dusk</h3>
+<p>Play as many dusk cards as you want. Secrets, items and keys belong on your own bed, other cards on the player they are meant for. Everyone sees which cards you play, but not what secrets you lay down.</p>
+
+<h3>5. Night</h3>
+<p>Do exactly one of these things:</p>
+<ul>
+  <li><strong>Put one card on top of a deck</strong> of any living player, including your own. It has to be a card you can use, or any castle card. Castle cards have no effect there, the player just draws them.</li>
+  <li><strong>Throw one card away.</strong> Keys can't be thrown away, and False Evidence only by vampires.</li>
+</ul>
+<p>Nobody sees what you do. You have to act if you hold any card that allows it. If you do not manage it in time, a random card is thrown away for you. A key goes on your own deck instead, but only if you hold nothing else.</p>
+<p>Some cards have to go first, as your action of the night: nightjars and the cards of the Loony on the discard pile, and the cards of the Executioner on his own deck.</p>
+<p>If several players put a card on the same deck, the last one lies on top and is drawn first.</p>
+
+<h2 id="trial">Trials</h2>
+<p>With the card Accuse you put a player on trial, even yourself. The timer of the phase stops and everyone alive votes, including the accuser. Only the accused and those who are hiding or paralyzed do not vote.</p>
+<ul>
+  <li>The voting takes up to 15 seconds and a vote can't be changed.</li>
+  <li>Whoever does not vote counts as not guilty.</li>
+  <li>If <strong>more than half</strong> of the voters say guilty, the accused is lynched and dies. A tie is not enough.</li>
+  <li>Everyone then sees who voted how.</li>
+</ul>
+
+<h2 id="death">Lives and death</h2>
+<p>You start with 3 lives and can never have more. If you lose the last one, are lynched or a card kills you, you are out of the match.</p>
+<ul>
+  <li>Everyone learns whether you were a human or a vampire, but not your role.</li>
+  <li>Your hand, items and secrets go to the discard pile. Keys and False Evidence can't be discarded, so they are shuffled into the castle deck.</li>
+  <li>You can't act, vote or talk until the end of the match, but you still win with your side.</li>
+  <li>Your bed keeps its place at the table.</li>
+</ul>
+
+<h2 id="seats">Left, right and neighbors</h2>
+<p>Imagine that the beds stand in a circle, although the screen shows them next to each other. <strong>To your right</strong> is the next bed on the right side of the screen, <strong>to your left</strong> the next one on the left side. The first and the last bed are neighbors: right of the last bed is the first one.</p>
+<p>The cards of the Executioner, the Chatterbox and the Healing Station also count the beds of the dead. Photo Trap and Room Swap skip them.</p>
+
+<h2 id="roles">Roles and their cards</h2>
+<p>The number says how many copies are in the deck. "Others" are all who can't use the card as their own.</p>
+
+<h3 class="vampire">Dracula (vampire)</h3>
+<div class="scroll"><table>
+  <tr><th>Card</th><th>When drawn in the morning</th></tr>
+  <tr><td>4× <span class="common">Big Bite</span></td><td>Humans have to play it and lose 2 lives. Vampires can play, take or discard it.</td></tr>
+  <tr><td>2× <span class="rare">Total Drain</span></td><td>Humans have to play it and die. Vampires can play, take or discard it.</td></tr>
+  <tr><td>1× <span class="legendary">Transformation</span></td><td>Humans have to play it and become vampires. Vampires can play, take or discard it. At night, only those who started as vampires can put it on a deck.</td></tr>
+</table></div>
+<p>A transformed player keeps their hand, deck and lives. Only they learn about it, and from now on they can use vampire cards instead of the cards of their old role.</p>
+
+<h3 class="vampire">Dracula's Bride (vampire)</h3>
+<div class="scroll"><table>
+  <tr><th>Card</th><th>When drawn in the morning</th></tr>
+  <tr><td>4× <span class="common">Small Bite</span></td><td>Humans have to play it and lose 1 life. Vampires can play, take or discard it.</td></tr>
+  <tr><td>2× <span class="rare">False Evidence</span></td><td>Humans have to take it and can't get rid of it on their own. Vampires can take or discard it. In the hand of a human it looks as if they were a vampire.</td></tr>
+  <tr><td>1× <span class="legendary">Hypnosis</span></td><td>Humans have to play it. Until the end of the match they can't talk, accuse others or show evidence, but they can still vote. Vampires can play, take or discard it.</td></tr>
+</table></div>
+
+<h3 class="vampire">Dracula's Servant (vampire)</h3>
+<div class="scroll"><table>
+  <tr><th>Card</th><th>When drawn in the morning</th></tr>
+  <tr><td>4× <span class="common">Small Bite</span></td><td>Humans have to play it and lose 1 life. Vampires can play, take or discard it.</td></tr>
+  <tr><td>2× <span class="rare">Big Bite</span></td><td>Humans have to play it and lose 2 lives. Vampires can play, take or discard it.</td></tr>
+  <tr><td>1× <span class="legendary">Paralysis</span></td><td>Humans have to play it. They stop drawing and can't explore, play cards, act at night or vote until their next morning. Vampires can play, take or discard it.</td></tr>
+</table></div>
+
+<h3 class="human">Van Helsing (human)</h3>
+<div class="scroll"><table>
+  <tr><th>Card</th><th>What it does</th></tr>
+  <tr><td>4× <span class="common">Garlic</span></td><td>Humans can take or discard it in the morning, vampires have to discard it.</td></tr>
+  <tr><td>2× <span class="rare">Wooden Stake</span></td><td>Others have to play it and die. If the victim was a human, Van Helsing dies too and can't win any more. Van Helsing himself can take or discard it.</td></tr>
+  <tr><td>1× <span class="legendary">Vigilance</span></td><td>Everyone can take or discard it in the morning. Van Helsing plays it on himself at dusk. Nobody can put a card on his deck the following night, not even he. It is discarded in the morning.</td></tr>
+</table></div>
+
+<h3 class="human">Priest (human)</h3>
+<div class="scroll"><table>
+  <tr><th>Card</th><th>When drawn in the morning</th></tr>
+  <tr><td>4× <span class="common">Prayer</span></td><td>Others discard it. If the very next card they draw is a vampire card, they can discard it as well.</td></tr>
+  <tr><td>2× <span class="rare">Holy Water</span></td><td>Others discard it. They can discard all vampire cards they draw until their next morning.</td></tr>
+  <tr><td>1× <span class="legendary">Holy Cross</span></td><td>Others have to play it as a permanent item. From now on they can discard all vampire cards they draw.</td></tr>
+</table></div>
+<p>The Priest takes his own cards into his hand, so they do not protect him.</p>
+
+<h3 class="human">Doctor (human)</h3>
+<p>Everyone can use the cards of the Doctor.</p>
+<div class="scroll"><table>
+  <tr><th>Card</th><th>When drawn in the morning</th></tr>
+  <tr><td>4× <span class="common">Bandages</span></td><td>Play it to get 1 life back, take it or discard it.</td></tr>
+  <tr><td>2× <span class="rare">First Aid Kit</span></td><td>Play it to get 2 lives back, take it or discard it.</td></tr>
+  <tr><td>1× <span class="legendary">Healing Station</span></td><td>Play it to give all lives back to you and both your neighbors, take it or discard it. It does not bring back the dead.</td></tr>
+</table></div>
+
+<h3 class="human">Nightjar Catchers (human)</h3>
+<p>There are two of them, they only differ in the legendary card.</p>
+<div class="scroll"><table>
+  <tr><th>Card</th><th>What it does</th></tr>
+  <tr><td>4× <span class="common">Forest Nightjar</span><br>2× <span class="rare">Castle Nightjar</span><br>1× <span class="legendary">Golden</span> or <span class="legendary">Diamond Nightjar</span></td><td>Everyone has to take it in the morning. Whoever holds a nightjar has to put it on the discard pile at night as their action, and this includes the Nightjar Catchers.</td></tr>
+</table></div>
+
+<h3 class="human">Loony (human)</h3>
+<div class="scroll"><table>
+  <tr><th>Card</th><th>What it does</th></tr>
+  <tr><td>4× <span class="common">Whoopee Cushion</span><br>2× <span class="rare">Stink Bomb</span><br>1× <span class="legendary">Ladybug Army</span></td><td>Everyone has to take it in the morning. Those who are not the Loony have to put it on the discard pile at night as their action. The Loony can put it on any deck.</td></tr>
+</table></div>
+
+<h3 class="human">Arsonist (human)</h3>
+<div class="scroll"><table>
+  <tr><th>Card</th><th>When drawn in the morning</th></tr>
+  <tr><td>4× <span class="common">Burnt Item</span></td><td>Others have to play it and discard 1 card of their choice from their hand.</td></tr>
+  <tr><td>2× <span class="rare">Burnt Pants</span></td><td>Others have to play it and discard 2 cards of their choice from their hand.</td></tr>
+  <tr><td>1× <span class="legendary">Burnt Room</span></td><td>Others have to play it and discard their whole hand.</td></tr>
+</table></div>
+<p>Keys do not burn, and False Evidence only burns in the hand of a vampire. The Arsonist can play, take or discard these cards.</p>
+
+<h3 class="human">Executioner (human)</h3>
+<p>Each card is a task: a certain player has to be <strong>lynched in a trial while the card is in the Executioner's hand</strong>. It does not matter who has accused them or how the Executioner voted. The target is marked on the Executioner's screen.</p>
+<div class="scroll"><table>
+  <tr><th>Card</th><th>Who has to be lynched</th></tr>
+  <tr><td>4× <span class="common">False Accusation</span></td><td>The player to your left, to your right, two places to your left, or two places to your right (one card each)</td></tr>
+  <tr><td>2× <span class="rare">Wrongful Accusation</span></td><td>The player three places to your left or three places to your right (one card each)</td></tr>
+  <tr><td>1× <span class="legendary">Self-Loathing</span></td><td>You. Then you choose one of the players who voted guilty, and they die with you.</td></tr>
+</table></div>
+<p>The Executioner has to take these cards in the morning and has to put one of them on top of his own deck every night while he holds any. Others can take or discard them and can only throw them away at night. If the target dies in another way, the task can't be fulfilled any more. An Executioner without a fulfilled task can still win with the humans if he gets rid of his cards.</p>
+
+<h3 class="human">Chatterbox (human)</h3>
+<div class="scroll"><table>
+  <tr><th>Card</th><th>What it says to whoever draws it</th></tr>
+  <tr><td>4× <span class="common">Blabbing</span></td><td>"Hey, I'm two places to your right!"</td></tr>
+  <tr><td>2× <span class="rare">Distant Blabbing</span></td><td>"Hey, I'm three places to your right!"</td></tr>
+  <tr><td>1× <span class="legendary">Epic Blabbing</span></td><td>"Hey, I'm right across from you!" That is four places to the right.</td></tr>
+</table></div>
+<p>Only the player who draws it reads the message, then they have to discard it. The Chatterbox can put the card on any deck, so the message does not have to be true. He takes his own cards into his hand.</p>
+
+<h2 id="castle">Cards of the castle</h2>
+<p>Everyone can use them, and all are played at dusk. If you draw one from your deck in the morning, you take it.</p>
+<h3 class="common">Common (4 copies of each)</h3>
+<div class="scroll"><table>
+  <tr><th>Card</th><th>What it does</th></tr>
+  <tr><td>Key</td><td>Put it on the table. With the third key the humans win. It can't be discarded, but you can put it on somebody's deck at night.</td></tr>
+  <tr><td>Accuse</td><td>Put a player on <a href="#trial">trial</a>. You can't accuse those who are hiding, and you can't use it under Hypnosis.</td></tr>
+  <tr><td>Theft</td><td>Take a random card from the hand of another player. Only you two know which one it was.</td></tr>
+  <tr><td>Personal Search</td><td>Look at a random card from the hand of another player and return it. Only you two know which one it was.</td></tr>
+  <tr><td>Friendly Gift</td><td>Give one card of your choice from your hand to another player.</td></tr>
+  <tr><td>Change of Fate</td><td><strong>Secret:</strong> shuffle your deck.</td></tr>
+  <tr><td>Crystal Ball</td><td><strong>Secret:</strong> look at the top card of any living player's deck.</td></tr>
+  <tr><td>Confuse the Enemy</td><td><strong>Secret:</strong> nothing happens, but the others do not know that until dawn.</td></tr>
+</table></div>
+<h3 class="rare">Rare (2 copies of each)</h3>
+<div class="scroll"><table>
+  <tr><th>Card</th><th>What it does</th></tr>
+  <tr><td>Public Search</td><td>Show everyone a random card from the hand of another player and return it.</td></tr>
+  <tr><td>Show Evidence</td><td>Show everyone one card of your choice from your hand. You can't use it under Hypnosis.</td></tr>
+  <tr><td>Exchange</td><td>Exchange a card with another player, each of you chooses which one to give.</td></tr>
+  <tr><td>Rest</td><td>Draw from your deck again, just like in the morning, until you take a card.</td></tr>
+  <tr><td>Change of Favor</td><td><strong>Secret:</strong> choose a living player who gets the token of the starting player.</td></tr>
+  <tr><td>Photo Trap</td><td><strong>Secret:</strong> choose your deck or the deck of a neighbor. Everyone learns who put a card on it last night.</td></tr>
+  <tr><td>Insomnia</td><td><strong>Secret:</strong> you do not draw any cards this morning.</td></tr>
+</table></div>
+<h3 class="legendary">Legendary (1 copy of each)</h3>
+<div class="scroll"><table>
+  <tr><th>Card</th><th>What it does</th></tr>
+  <tr><td>Hiding</td><td><strong>Item until your next morning:</strong> nobody can accuse you, but you can't vote either.</td></tr>
+  <tr><td>Medieval Armor</td><td><strong>Permanent item:</strong> traps do not hurt you and do not end your exploration.</td></tr>
+  <tr><td>Neck Brace</td><td><strong>Permanent item:</strong> you can discard Small Bite, Big Bite and Total Drain when you draw them.</td></tr>
+  <tr><td>Room Swap</td><td><strong>Secret:</strong> choose another living player and draw from their deck this morning. The others shift by the same number of places.</td></tr>
+</table></div>
+
+<h2 id="traps">Traps</h2>
+<p>Traps are not in the castle deck. When you step on one while exploring, a random one appears:</p>
+<div class="scroll"><table>
+  <tr><th>Trap</th><th>What it does</th></tr>
+  <tr><td>Bear Trap, Stepped on a Nail</td><td>You lose 1 life and can't explore any more today.</td></tr>
+  <tr><td>Cut in Half</td><td>You are dead. It appears instead of any other trap that would take your last life.</td></tr>
+</table></div>
+
+<h2 id="talking">Talking</h2>
+<ul>
+  <li>Talk whenever you want, in the chat or in the voice chat if the host has allowed it.</li>
+  <li>You can say anything about your role and your cards, and you can lie. Nobody has to prove anything.</li>
+  <li>The dead and those under Hypnosis have to be silent until the end of the match.</li>
+  <li>When a player leaves an online match, a bot plays for them. They can come back. If the host leaves, the match ends for everyone.</li>
+</ul>
+
+<p><a href="privacy-policy.html">Privacy Policy</a> · <a href="terms-of-service.html">Terms of Service</a></p>
+</body>
+</html>
